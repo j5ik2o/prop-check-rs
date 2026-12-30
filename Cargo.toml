@@ -6,7 +6,7 @@ description = "A Property-based testing Library in Rust"
 repository="https://github.com/j5ik2o/prop-check-rs"
 readme = "./README.md"
 license = "MIT OR Apache-2.0"
-edition = "2018"
+edition = "2021"
 keywords = ["testing", "property-based"]
 
 [badges]
